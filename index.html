@@ -304,7 +304,7 @@ details.pick .count { font-weight: 400; color: var(--muted); font-size: 13px; ma
 <div id="login" hidden>
   <div class="card">
     <h2>Sarah-Kryspy</h2>
-    <p class="note" style="text-align:center;margin:0">Type your Sarah-Kryspy stock app name and PIN. Only admins can open the calculator. This device stays logged in.</p>
+    <p class="note" style="text-align:center;margin:0">Type your Sakal stock app name and PIN. Only admins can open the calculator. This device stays logged in.</p>
     <div class="field"><label for="loginUser">Name</label><input id="loginUser" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false"></div>
     <div class="field"><label for="loginPin">PIN</label><input id="loginPin" class="pin" type="password" inputmode="numeric" autocomplete="current-password" maxlength="6"></div>
     <p class="err" id="loginErr" role="alert"></p>
@@ -1306,7 +1306,7 @@ function renderSync() {
   const row = $("syncRow"); if (!row) return;
   row.hidden = !CFG || !auth;
   $("storageNote").textContent = CFG
-    ? "Batches are saved online in the Sarah-Kryspy database and open on any admin's phone. CSV export is an extra copy you keep yourself."
+    ? "Batches are saved online in the Sakal database and open on any admin's phone. CSV export is an extra copy you keep yourself."
     : "Batches are saved on this phone/browser only. Export a CSV regularly as a backup.";
   if (!auth) return;
   const n = pending.del.length + Object.keys(pending.save).length;

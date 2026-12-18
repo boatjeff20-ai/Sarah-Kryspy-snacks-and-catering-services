@@ -1,6 +1,6 @@
 // Offline support for the Sarah-Kryspy calculator.
 // Bump VERSION whenever index.html changes so phones pick up the new version.
-const VERSION = "sarah-kryspy-v1";
+const VERSION = "sarah-kryspy-v2";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./config.js"];
 
 self.addEventListener("install", e => {
